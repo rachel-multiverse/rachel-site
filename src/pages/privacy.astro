@@ -6,7 +6,7 @@ import Layout from '../layouts/Layout.astro';
   <main id="main-content" class="legal">
     <div class="container">
       <h1>Privacy Policy</h1>
-      <p class="last-updated">Last updated: February 2026</p>
+      <p class="last-updated">Last updated: 4 November 2026</p>
 
       <section>
         <h2>Overview</h2>
@@ -17,16 +17,20 @@ import Layout from '../layouts/Layout.astro';
         <h2>Data We Collect</h2>
 
         <h3>Crash Reports & Performance Data</h3>
-        <p>We use <a href="https://sentry.io">Sentry</a> to collect crash reports and performance metrics. This helps us identify and fix bugs. This data includes:</p>
+        <p>Rachel starts <a href="https://sentry.io">Sentry</a> automatically to report crashes, errors and performance problems. We use these reports to find and fix bugs. They can include:</p>
         <ul>
-          <li>Device type and operating system version</li>
-          <li>App version</li>
-          <li>Crash logs and stack traces</li>
-          <li>Performance timing data</li>
-          <li>A screenshot of the app at the moment of a crash</li>
+          <li>Device type, operating system and app version</li>
+          <li>Crash logs, stack traces, app hangs and session information</li>
+          <li>Performance timings and sampled profiling data</li>
+          <li>Recent app and network activity recorded as diagnostic breadcrumbs, and failed-request diagnostics</li>
+          <li>An installation identifier used to associate diagnostic events and sessions from the same installation</li>
         </ul>
-        <p>Crash screenshots help us understand what was happening when something went wrong. They may show the game screen, including cards in your hand. This data is not linked to your identity.</p>
-        <p>We do not collect your IP address or any personally identifiable information through Sentry.</p>
+        <p>Some performance and profiling data is sampled. Crash and error reporting is not limited to that same sample.</p>
+        <p>Rachel does not deliberately add your player identity or contact details to these reports. However, diagnostic reports are not guaranteed to be anonymous: they include an installation identifier, and Sentry receives a network connection from your device. We have not verified whether the service stores the connection's IP address. Disabling Sentry's default personal-information option does not establish that no personal data is processed.</p>
+
+        <h3>Crash Screenshots and App Versions</h3>
+        <p>Earlier versions can attach an app screenshot to a crash or error report. A screenshot may contain cards, displayed player names or other information on the screen. Sentry has default masking, but we cannot guarantee that every part of a game screen is masked.</p>
+        <p>The unreleased local 1.5 candidate disables new automatic screenshot capture and attachment while retaining ordinary diagnostic reporting. This is not a claim that the change is already available in the App Store. It also does not delete reports or images saved by an older version: queued reports, including earlier screenshots, may still be sent after an upgrade.</p>
 
         <h3>Game Center</h3>
         <p>If you use multiplayer features, Apple's Game Center handles player authentication and matchmaking. Please refer to <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a> for details on how Game Center data is handled.</p>
@@ -36,23 +40,24 @@ import Layout from '../layouts/Layout.astro';
       </section>
 
       <section>
-        <h2>Data We Don't Collect</h2>
-        <ul>
-          <li>We don't collect your name, email, or contact information</li>
-          <li>We don't track your location</li>
-          <li>We don't use advertising or analytics SDKs</li>
-          <li>We don't sell or share your data with third parties</li>
-        </ul>
+        <h2>Sharing and Other Uses</h2>
+        <p>Diagnostic data is sent to Sentry to help us maintain Rachel. See <a href="https://sentry.io/privacy/">Sentry's Privacy Policy</a> for its handling of personal data. Game Center is provided by Apple as described above. We do not sell your data or use advertising SDKs or location tracking.</p>
       </section>
 
       <section>
-        <h2>Local Storage</h2>
-        <p>Rachel stores your game settings, statistics, and achievements locally on your device. This data is not transmitted to any server.</p>
+        <h2>Storage and Deletion</h2>
+        <p>Rachel keeps game settings, statistics and achievements on your device. Removing the app's local data does not remove reports already sent to Sentry or information held by Game Center.</p>
+        <p>Diagnostic reports may be queued on your device before being sent. Disabling new screenshot capture does not purge that queue. For questions about diagnostic retention or a deletion request, contact <a href="mailto:rachel@stevehill.xyz">rachel@stevehill.xyz</a>. We have not independently verified Sentry's server-side retention settings.</p>
+      </section>
+
+      <section>
+        <h2>Your Choices</h2>
+        <p>Ordinary diagnostic reporting starts automatically; the app does not currently offer a reporting opt-out switch. Stopping use of the app stops it generating new reports, but does not recall data already sent. Contact us about privacy concerns or deletion requests. Game Center information is managed through Apple's services.</p>
       </section>
 
       <section>
         <h2>Children's Privacy</h2>
-        <p>Rachel does not knowingly collect any personal information from children under 13.</p>
+        <p>The diagnostic reporting described above is not restricted by a player's age. If you believe a report includes a child's personal information, contact us at <a href="mailto:rachel@stevehill.xyz">rachel@stevehill.xyz</a>.</p>
       </section>
 
       <section>
