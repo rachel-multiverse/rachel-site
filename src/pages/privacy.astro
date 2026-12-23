@@ -6,7 +6,7 @@ import Layout from '../layouts/Layout.astro';
   <main id="main-content" class="legal">
     <div class="container">
       <h1>Privacy Policy</h1>
-      <p class="last-updated">Last updated: 4 November 2026</p>
+      <p class="last-updated">Last updated: 23 December 2026</p>
 
       <section>
         <h2>Overview</h2>
@@ -29,8 +29,8 @@ import Layout from '../layouts/Layout.astro';
         <p>Rachel does not deliberately add your player identity or contact details to these reports. However, diagnostic reports are not guaranteed to be anonymous: they include an installation identifier, and Sentry receives a network connection from your device. We have not verified whether the service stores the connection's IP address. Disabling Sentry's default personal-information option does not establish that no personal data is processed.</p>
 
         <h3>Crash Screenshots and App Versions</h3>
-        <p>Earlier versions can attach an app screenshot to a crash or error report. A screenshot may contain cards, displayed player names or other information on the screen. Sentry has default masking, but we cannot guarantee that every part of a game screen is masked.</p>
-        <p>The unreleased local 1.5 candidate disables new automatic screenshot capture and attachment while retaining ordinary diagnostic reporting. This is not a claim that the change is already available in the App Store. It also does not delete reports or images saved by an older version: queued reports, including earlier screenshots, may still be sent after an upgrade.</p>
+        <p>Versions of Rachel before 1.5 can attach an app screenshot to a crash or error report. A screenshot may contain cards, displayed player names or other information on the screen. Sentry has default masking, but we cannot guarantee that every part of a game screen is masked.</p>
+        <p>Version 1.5 and later do not take or attach these screenshots, but still send ordinary diagnostic reports. Updating does not delete reports or images saved by an older version: queued reports, including earlier screenshots, may still be sent after an upgrade.</p>
 
         <h3>Game Center</h3>
         <p>If you use multiplayer features, Apple's Game Center handles player authentication and matchmaking. Please refer to <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a> for details on how Game Center data is handled.</p>
@@ -46,7 +46,9 @@ import Layout from '../layouts/Layout.astro';
 
       <section>
         <h2>Storage and Deletion</h2>
-        <p>Rachel keeps game settings, statistics and achievements on your device. Removing the app's local data does not remove reports already sent to Sentry or information held by Game Center.</p>
+        <p>Rachel keeps game settings, statistics and achievements on your device.</p>
+        <p>From version 1.6, it also keeps a running tally of who has made whom pick up cards, which includes the names of the people you played with. The tally starts again after a break of more than four hours, once you finish another game. You can clear it at any time with Reset Statistics. Rachel does not send it to us.</p>
+        <p>Removing the app's local data does not remove reports already sent to Sentry or information held by Game Center.</p>
         <p>Diagnostic reports may be queued on your device before being sent. Disabling new screenshot capture does not purge that queue. For questions about diagnostic retention or a deletion request, contact <a href="mailto:rachel@stevehill.xyz">rachel@stevehill.xyz</a>. We have not independently verified Sentry's server-side retention settings.</p>
       </section>
 
